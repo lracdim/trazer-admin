@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function DownloadAppPage() {
     return (
         <div className="p-8">
